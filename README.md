@@ -1,0 +1,2 @@
+# NeuroSAGE-Selective-Fallback-Scalp-EEG-Classification-Under-Analytical-Edge
+this study used a mixed 32-position input template  signals, as scalp-EEG channel . We therefore performed a complete reviewer-resolution rerun using verified scalp electrodes only.   comprised 43~participants (27 typically developing controls and 16 participants with ASD). fixed eight-channel scalp montage (FP1, FP2, F3, F4, C3, C4, O1, and O2) 
